@@ -1,0 +1,77 @@
+{
+  "stabilize_console": {
+    "name": "Stabilize the TARDIS Console",
+    "aliases": ["console", "tardis", "stabilize"],
+    "location": "console_room",
+    "required_items": ["sonic_screwdriver"],
+    "clues": ["Examine the console.", "Scan the crack.", "Use the sonic screwdriver on the console."],
+    "solution": "TAKE SONIC, SCAN CRACK, USE SONIC ON CONSOLE.",
+    "alternate_solution": "Open the panel first for extra flavor, then use the sonic on the console.",
+    "reward": "Unlocks London, 1963, as the first TARDIS coordinate.",
+    "hints": [
+      "The console is not merely broken; it is resonating with the crack.",
+      "You need a tool that can tune or scan the console's temporal fracture.",
+      "Take the sonic screwdriver, then USE SONIC ON CONSOLE."
+    ]
+  },
+  "junkyard_gate": {
+    "name": "The Junkyard Gate",
+    "aliases": ["gate", "watchman", "guard"],
+    "location": "junkyard_gate",
+    "required_items": ["psychic_paper"],
+    "clues": ["Talk to the watchman.", "Examine the clipboard.", "The Doctor often solves official-looking problems with official-looking paper."],
+    "solution": "USE PSYCHIC PAPER ON WATCHMAN.",
+    "alternate_solution": "GIVE JELLY BABIES TO WATCHMAN.",
+    "reward": "Opens the junkyard.",
+    "hints": [
+      "The watchman is not evil. He just needs a reason to let you through.",
+      "Something in the TARDIS wardrobe can make you look official.",
+      "Use psychic paper on the watchman, or offer jelly babies if you found them."
+    ]
+  },
+  "cracked_television": {
+    "name": "The Cracked Television",
+    "aliases": ["television", "tv", "screen", "crack"],
+    "location": "cracked_television_room",
+    "required_items": ["sonic_screwdriver"],
+    "clues": ["Scan the television.", "Sarah Jane mentions memory as a carrier wave.", "Gallifreyan geometry can also stabilize the crack."],
+    "solution": "SCAN TELEVISION, then USE SONIC ON TELEVISION.",
+    "alternate_solution": "USE GALLIFREYAN CUBE ON TELEVISION.",
+    "reward": "Claims the London fracture shard.",
+    "hints": [
+      "The television is receiving memory, not broadcast.",
+      "Scan it before applying a tool. The resonance matters.",
+      "SCAN TELEVISION, then USE SONIC ON TELEVISION. The Gallifreyan cube also works."
+    ]
+  },
+  "cable_bridge": {
+    "name": "The Sparking Cable Nest",
+    "aliases": ["cable", "cables", "gap", "bridge"],
+    "location": "cable_nest",
+    "required_items": ["scarf"],
+    "clues": ["Scan the cables.", "The gap needs something long and insulating.", "Fashion can be engineering."],
+    "solution": "USE SCARF ON CABLES.",
+    "alternate_solution": "Future builds may allow charged vortex jumps at a paradox cost.",
+    "reward": "Opens the path to the Skaro bunker echo.",
+    "hints": [
+      "You need to cross live cables without becoming part of the circuit.",
+      "The TARDIS wardrobe has something very long and not metal.",
+      "Use the scarf on the cables."
+    ]
+  },
+  "dalek_logic": {
+    "name": "The Damaged Dalek Logic Lock",
+    "aliases": ["dalek", "logic", "archive", "empathy relay"],
+    "location": "dalek_logic_chamber",
+    "required_items": ["sonic_screwdriver"],
+    "clues": ["Scan the Dalek.", "Ask the Dalek about mercy or choice.", "The relay can be tuned, not hacked."],
+    "solution": "SCAN DALEK, then ASK DALEK ABOUT MERCY or USE SONIC ON RELAY.",
+    "alternate_solution": "Use the perception filter on the Dalek to make yourself a low-priority maintenance issue.",
+    "reward": "Opens the Thal archive and avoids violence.",
+    "hints": [
+      "This is not a combat encounter. The Dalek is stuck in a logic loop.",
+      "Scan it to find the unauthorized relay.",
+      "After scanning, ask about mercy or use the sonic on the empathy relay."
+    ]
+  }
+}

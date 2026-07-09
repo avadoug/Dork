@@ -1,0 +1,17 @@
+{
+  "name": "The Fractured Vortex",
+  "short_name": "Fractured Vortex",
+  "description": "A free fan-made parser adventure with original parody sci-fi artwork.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#06151a",
+  "theme_color": "#071b22",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

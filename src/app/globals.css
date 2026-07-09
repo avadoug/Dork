@@ -1,0 +1,783 @@
+:root {
+  color-scheme: dark;
+  --font-scale: 1;
+  --ink: #fff7df;
+  --paper: #e7f3eb;
+  --muted: #aec6bf;
+  --dim: #79918c;
+  --void: #02080b;
+  --deep: #06151a;
+  --glass: rgba(4, 18, 23, 0.82);
+  --glass-strong: rgba(1, 9, 12, 0.94);
+  --line: rgba(242, 194, 113, 0.28);
+  --line-strong: rgba(90, 226, 209, 0.52);
+  --cyan: #59d3c6;
+  --cyan-bright: #7af4e8;
+  --gold: #efbe66;
+  --copper: #c96f42;
+  --violet: #b39bff;
+  --green: #8bea9f;
+  --red: #ff7168;
+  --shadow: rgba(0, 0, 0, 0.52);
+}
+
+html[data-contrast="high"] {
+  --ink: #ffffff;
+  --paper: #ffffff;
+  --muted: #e5fff8;
+  --glass: rgba(0, 0, 0, 0.92);
+  --glass-strong: rgba(0, 0, 0, 0.98);
+  --line: rgba(255, 255, 255, 0.54);
+  --line-strong: #ffffff;
+  --cyan: #9ffff6;
+  --gold: #ffe08a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--void);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  background:
+    linear-gradient(90deg, rgba(2, 10, 13, 0.92), rgba(7, 27, 34, 0.48) 48%, rgba(3, 8, 11, 0.9)),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.72)),
+    url("/assets/vortex-archive-hero.png") center / cover fixed no-repeat;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--cyan-bright);
+  outline-offset: 3px;
+}
+
+.site-shell {
+  position: relative;
+  min-height: 100vh;
+  padding: clamp(0.75rem, 2vw, 2rem);
+  display: grid;
+  place-items: center;
+  overflow-x: hidden;
+  isolation: isolate;
+}
+
+.vortex-field {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(89, 211, 198, 0.17), transparent 22rem),
+    radial-gradient(circle at 74% 64%, rgba(239, 190, 102, 0.13), transparent 24rem),
+    radial-gradient(circle at 48% 38%, rgba(179, 155, 255, 0.11), transparent 25rem),
+    linear-gradient(rgba(255, 255, 255, 0.024) 1px, transparent 1px);
+  background-size: auto, auto, auto, 100% 4px;
+  mix-blend-mode: screen;
+  animation: slow-drift 18s ease-in-out infinite alternate;
+}
+
+html[data-motion="reduced"] .vortex-field,
+html[data-motion="reduced"] .terminal-frame::before,
+html[data-motion="reduced"] .log-entry {
+  animation: none !important;
+}
+
+@keyframes slow-drift {
+  from {
+    filter: hue-rotate(0deg) saturate(1);
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    filter: hue-rotate(12deg) saturate(1.12);
+    transform: translate3d(0, -0.65rem, 0);
+  }
+}
+
+.eyebrow {
+  margin: 0 0 0.45rem;
+  color: var(--gold);
+  font-family: "Trebuchet MS", system-ui, sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  overflow-wrap: anywhere;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.45rem, 6vw, 5.6rem);
+  line-height: 0.88;
+  letter-spacing: 0;
+  text-shadow: 0 16px 44px var(--shadow);
+}
+
+.title-screen,
+.game-console {
+  width: min(1320px, 100%);
+}
+
+.title-screen {
+  min-height: calc(100vh - 4rem);
+  display: grid;
+  align-items: flex-end;
+}
+
+.title-panel {
+  width: min(860px, 100%);
+  margin-bottom: clamp(1rem, 5vh, 4rem);
+  padding: clamp(1rem, 2.8vw, 2rem);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: linear-gradient(135deg, rgba(2, 10, 13, 0.89), rgba(9, 37, 43, 0.76));
+  box-shadow: 0 32px 90px var(--shadow);
+  backdrop-filter: blur(18px);
+}
+
+.subtitle {
+  max-width: 66ch;
+  margin: 1rem 0 0;
+  color: var(--paper);
+  font-size: clamp(1rem, 2vw, 1.22rem);
+  line-height: 1.55;
+}
+
+.title-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.4rem;
+}
+
+.primary-button,
+.secondary-button,
+.small-button,
+.settings-actions button,
+.example-commands button,
+.save-tools button,
+.command-bar button,
+.panel-tabs button {
+  border: 1px solid rgba(89, 211, 198, 0.36);
+  border-radius: 8px;
+  background: rgba(89, 211, 198, 0.11);
+  color: var(--ink);
+  cursor: pointer;
+  transition: transform 140ms ease, border-color 140ms ease, background 140ms ease;
+}
+
+.primary-button {
+  min-height: 3rem;
+  padding: 0.75rem 1rem;
+  border-color: rgba(239, 190, 102, 0.65);
+  background: linear-gradient(135deg, rgba(239, 190, 102, 0.28), rgba(201, 111, 66, 0.2));
+  font-family: "Trebuchet MS", system-ui, sans-serif;
+  text-transform: uppercase;
+}
+
+.secondary-button,
+.small-button {
+  min-height: 3rem;
+  padding: 0.7rem 0.9rem;
+  font-family: "Trebuchet MS", system-ui, sans-serif;
+}
+
+.small-button {
+  min-height: 2.35rem;
+  padding: 0.45rem 0.75rem;
+}
+
+button:hover:not(:disabled) {
+  border-color: var(--gold);
+  background: rgba(239, 190, 102, 0.16);
+  transform: translateY(-1px);
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.title-disclaimer {
+  margin-top: 1.25rem;
+  color: var(--muted);
+  font-family: "Trebuchet MS", system-ui, sans-serif;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.game-console {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.console-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+}
+
+.console-stats {
+  min-width: min(100%, 22rem);
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: rgba(2, 10, 13, 0.72);
+  font-family: "Trebuchet MS", system-ui, sans-serif;
+  box-shadow: 0 20px 60px var(--shadow);
+}
+
+.console-stats span {
+  color: var(--muted);
+}
+
+.console-stats strong {
+  color: var(--cyan);
+  white-space: nowrap;
+}
+
+.game-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(18rem, 24rem);
+  gap: 0.9rem;
+  align-items: stretch;
+}
+
+.terminal-frame,
+.dashboard {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--glass);
+  box-shadow: 0 30px 90px var(--shadow);
+  backdrop-filter: blur(16px);
+}
+
+.terminal-frame {
+  position: relative;
+  min-height: min(72vh, 50rem);
+  overflow: hidden;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+.terminal-frame::before {
+  position: absolute;
+  inset: -2px;
+  z-index: -1;
+  content: "";
+  border-radius: inherit;
+  background: conic-gradient(from 120deg, rgba(89, 211, 198, 0.16), rgba(239, 190, 102, 0.2), rgba(179, 155, 255, 0.12), rgba(89, 211, 198, 0.16));
+  filter: blur(16px);
+  animation: slow-drift 10s ease-in-out infinite alternate;
+}
+
+.room-ribbon {
+  min-height: 3.2rem;
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 0.65rem;
+  align-items: center;
+  padding: 0.75rem 0.9rem;
+  border-bottom: 1px solid rgba(239, 190, 102, 0.22);
+  background:
+    linear-gradient(90deg, rgba(239, 190, 102, 0.13), rgba(89, 211, 198, 0.07)),
+    rgba(0, 0, 0, 0.18);
+  color: var(--gold);
+  font-family: "Trebuchet MS", system-ui, sans-serif;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+}
+
+.output-log {
+  min-height: 0;
+  padding: 1rem;
+  overflow-y: auto;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: calc(0.96rem * var(--font-scale));
+  line-height: 1.6;
+  background:
+    linear-gradient(180deg, rgba(2, 10, 13, 0.28), rgba(0, 0, 0, 0.52)),
+    repeating-linear-gradient(0deg, transparent 0 1.45rem, rgba(89, 211, 198, 0.04) 1.45rem 1.5rem);
+}
+
+.log-entry {
+  margin: 0 0 1rem;
+  white-space: pre-wrap;
+  animation: fade-up 180ms ease-out;
+}
+
+.log-entry.command {
+  color: var(--gold);
+}
+
+.log-entry.response {
+  color: var(--paper);
+}
+
+.log-entry.system {
+  color: var(--cyan-bright);
+}
+
+.log-entry.warning {
+  color: var(--red);
+}
+
+.log-entry.achievement {
+  color: var(--green);
+  border-left: 3px solid var(--green);
+  padding-left: 0.75rem;
+}
+
+.output-log.relaxed .log-entry:last-child {
+  animation-duration: 420ms;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(0.25rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.command-bar {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 0.7rem;
+  align-items: center;
+  padding: 0.8rem;
+  border-top: 1px solid rgba(239, 190, 102, 0.22);
+  background: var(--glass-strong);
+}
+
+.command-prompt {
+  color: var(--cyan);
+  font-family: Consolas, "Courier New", monospace;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.command-bar input {
+  width: 100%;
+  min-height: 2.8rem;
+  border: 1px solid rgba(184, 200, 191, 0.28);
+  border-radius: 8px;
+  padding: 0 0.85rem;
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.075);
+  outline: none;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: max(1rem, calc(1rem * var(--font-scale)));
+}
+
+.command-bar input::placeholder {
+  color: rgba(231, 243, 235, 0.56);
+}
+
+.command-bar button {
+  width: 2.7rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+
+.dashboard {
+  min-height: min(72vh, 50rem);
+  padding: 0.75rem;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 0.75rem;
+}
+
+.panel-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.35rem;
+}
+
+.panel-tabs button {
+  min-height: 2.45rem;
+  padding: 0.45rem 0.35rem;
+  text-transform: capitalize;
+  font-family: "Trebuchet MS", system-ui, sans-serif;
+  font-size: 0.8rem;
+}
+
+.panel-tabs button.active {
+  border-color: var(--gold);
+  background: rgba(239, 190, 102, 0.18);
+  color: var(--gold);
+}
+
+.panel-body {
+  min-height: 0;
+  display: grid;
+  align-content: start;
+  gap: 0.75rem;
+  overflow: hidden;
+}
+
+.panel-heading {
+  padding: 0.75rem;
+  border: 1px solid rgba(184, 200, 191, 0.16);
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.23);
+}
+
+.panel-heading h2,
+.panel-body h3 {
+  margin: 0 0 0.35rem;
+  color: var(--gold);
+  font-family: "Trebuchet MS", system-ui, sans-serif;
+  font-size: 0.88rem;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.panel-heading p,
+.panel-body p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.inventory-grid,
+.visited-list {
+  min-height: 0;
+  max-height: 23rem;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.inventory-grid button,
+.map-card,
+.journal-entry,
+.achievement-list span {
+  width: 100%;
+  min-height: 2.45rem;
+  border: 1px solid rgba(89, 211, 198, 0.16);
+  border-radius: 8px;
+  padding: 0.55rem 0.65rem;
+  background: rgba(89, 211, 198, 0.075);
+  color: var(--paper);
+  text-align: left;
+}
+
+.inventory-grid button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.inventory-grid em {
+  color: var(--green);
+  font-style: normal;
+  font-size: 0.78rem;
+}
+
+.map-card {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.map-card strong {
+  color: var(--gold);
+  font-family: "Trebuchet MS", system-ui, sans-serif;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+}
+
+.visited-list {
+  padding-left: 1.25rem;
+  list-style: decimal;
+}
+
+.visited-list li {
+  margin-bottom: 0.35rem;
+  color: var(--paper);
+}
+
+.scroll-panel {
+  max-height: 18rem;
+  overflow: auto;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.achievement-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.achievement-list span {
+  width: auto;
+  min-height: 2rem;
+  color: var(--green);
+  font-family: "Trebuchet MS", system-ui, sans-serif;
+  font-size: 0.82rem;
+}
+
+.settings-panel {
+  overflow: auto;
+  padding-right: 0.1rem;
+}
+
+.setting-row,
+.toggle-row {
+  display: grid;
+  gap: 0.45rem;
+  padding: 0.7rem;
+  border: 1px solid rgba(184, 200, 191, 0.16);
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.19);
+  color: var(--paper);
+}
+
+.toggle-row {
+  grid-template-columns: auto 1fr;
+  align-items: center;
+}
+
+.setting-row select,
+.setting-row input[type="range"],
+.save-tools textarea {
+  width: 100%;
+}
+
+.setting-row select,
+.save-tools textarea {
+  border: 1px solid rgba(184, 200, 191, 0.28);
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.42);
+  color: var(--ink);
+  padding: 0.55rem;
+}
+
+.settings-actions {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.45rem;
+}
+
+.settings-actions button,
+.save-tools button {
+  min-height: 2.45rem;
+  padding: 0.45rem;
+}
+
+.save-tools {
+  border: 1px solid rgba(184, 200, 191, 0.16);
+  border-radius: 8px;
+  padding: 0.7rem;
+}
+
+.save-tools summary {
+  cursor: pointer;
+  color: var(--gold);
+}
+
+.save-tools textarea {
+  min-height: 8rem;
+  margin: 0.55rem 0;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.78rem;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.72);
+}
+
+.modal-card {
+  position: relative;
+  width: min(680px, 100%);
+  max-height: min(82vh, 52rem);
+  overflow: auto;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  padding: clamp(1rem, 2vw, 1.5rem);
+  background: linear-gradient(135deg, rgba(2, 10, 13, 0.96), rgba(9, 37, 43, 0.92));
+  box-shadow: 0 30px 90px var(--shadow);
+}
+
+.modal-card.wide {
+  width: min(940px, 100%);
+}
+
+.modal-card h2 {
+  margin: 0 0 0.7rem;
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+}
+
+.modal-card p {
+  color: var(--paper);
+  line-height: 1.6;
+}
+
+.modal-close {
+  position: absolute;
+  top: 0.7rem;
+  right: 0.7rem;
+  width: 2.4rem;
+  aspect-ratio: 1;
+  border: 1px solid rgba(239, 190, 102, 0.4);
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.28);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.command-guide-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+
+.command-guide-grid section {
+  border: 1px solid rgba(184, 200, 191, 0.16);
+  border-radius: 8px;
+  padding: 0.75rem;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.command-guide-grid h3 {
+  margin: 0 0 0.35rem;
+  color: var(--gold);
+  font-family: "Trebuchet MS", system-ui, sans-serif;
+  text-transform: uppercase;
+  font-size: 0.82rem;
+}
+
+.example-commands {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 1rem;
+}
+
+.example-commands button {
+  min-height: 2.25rem;
+  padding: 0.4rem 0.6rem;
+  font-family: Consolas, "Courier New", monospace;
+}
+
+@media (max-width: 980px) {
+  body {
+    background-attachment: scroll;
+  }
+
+  .site-shell {
+    place-items: flex-start center;
+  }
+
+  .console-header,
+  .game-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .console-header {
+    display: grid;
+  }
+
+  .console-stats {
+    width: 100%;
+  }
+
+  .terminal-frame {
+    min-height: 64vh;
+  }
+
+  .dashboard {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 620px) {
+  .site-shell {
+    padding: 0.65rem;
+  }
+
+  h1 {
+    font-size: 2.45rem;
+  }
+
+  .title-screen {
+    align-items: flex-start;
+    padding-top: 2.5rem;
+  }
+
+  .title-actions,
+  .console-stats,
+  .room-ribbon {
+    grid-template-columns: 1fr;
+  }
+
+  .title-actions {
+    display: grid;
+  }
+
+  .primary-button,
+  .secondary-button {
+    width: 100%;
+  }
+
+  .room-ribbon {
+    gap: 0.3rem;
+  }
+
+  .output-log {
+    padding: 0.8rem;
+  }
+
+  .panel-tabs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .settings-actions,
+  .command-guide-grid {
+    grid-template-columns: 1fr;
+  }
+}

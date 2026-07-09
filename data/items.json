@@ -1,0 +1,209 @@
+{
+  "tardis_key": {
+    "name": "TARDIS key",
+    "aliases": ["key", "tardis key"],
+    "portable": true,
+    "description": "A small key that knows it opens something larger than architecture.",
+    "use_alone": "The key warms in your hand. Somewhere nearby, the TARDIS tries to look innocent.",
+    "misuse": "The key refuses to dignify that lock by fitting it.",
+    "read": "No inscription. Just the quiet confidence of belonging."
+  },
+  "sonic_screwdriver": {
+    "name": "sonic screwdriver",
+    "aliases": ["sonic", "screwdriver", "sonic screwdriver"],
+    "portable": true,
+    "description": "A half-broken sonic screwdriver with a cracked emitter and a personality problem. It is still the best ridiculous tool in the universe.",
+    "take_message": "You take the sonic screwdriver. It buzzes once, the sound of a tool clearing its throat.",
+    "use_alone": "The sonic screwdriver buzzes, clicks, and produces a noise that suggests it has opinions.",
+    "misuse": "The sonic gives a small offended chirp. That is either impossible, locked, deadlocked, or wood.",
+    "optional_uses": {
+      "radio|wireless": "You tune the radio through thirteen stations, three distress calls, and one recipe for custard that should not work.",
+      "food machines|vending machine|machine": "The machine dispenses a biscuit, then an invoice, then a second biscuit for emotional damages."
+    }
+  },
+  "psychic_paper": {
+    "name": "psychic paper",
+    "aliases": ["paper", "wallet", "psychic paper"],
+    "portable": true,
+    "description": "Blank paper in a battered wallet. It shows people what they expect, unless they are too clever, too alien, or too tired to be fooled.",
+    "use_alone": "The paper reads: Definitely Allowed To Be Here. It adds a small underline for confidence.",
+    "misuse": "The psychic paper displays a tiny frowning face, which is unprofessional but fair.",
+    "optional_uses": {
+      "desk|files": "The papers on the desk briefly accept you as Head Inspector of Odd Paperwork. No one is impressed except the paperwork."
+    }
+  },
+  "jelly_babies": {
+    "name": "bag of jelly babies",
+    "aliases": ["jelly babies", "sweets", "candy", "bag"],
+    "portable": true,
+    "description": "A paper bag of cheerful sweets. The most underestimated diplomatic pouch in time and space.",
+    "use_alone": "You offer yourself a jelly baby. Accepted. Negotiations successful.",
+    "misuse": "The jelly baby bounces off with quiet, sugary dignity.",
+    "optional_uses": {
+      "food machines|machine": "You feed one jelly baby into the machine. It returns two, because even machines understand investment."
+    }
+  },
+  "scarf": {
+    "name": "impossibly long scarf",
+    "aliases": ["scarf", "long scarf", "fourth doctor scarf"],
+    "portable": true,
+    "wearable": true,
+    "description": "An impossibly long striped scarf. It could keep you warm, tie down a hatch, trip an invader, or become a plot device with fringe.",
+    "wear_message": "You wrap the scarf around yourself. Somewhere, a wardrobe rack salutes.",
+    "use_alone": "The scarf trails behind you with architectural ambition.",
+    "misuse": "The scarf catches on something irrelevant, just to stay in practice.",
+    "optional_uses": {
+      "cold|mars|snow": "The scarf is warm enough to make a hostile planet reconsider its attitude."
+    }
+  },
+  "fez": {
+    "name": "red fez",
+    "aliases": ["fez", "hat", "red hat"],
+    "portable": true,
+    "wearable": true,
+    "description": "A red fez. It has no tactical value, which is exactly why it keeps finding tactical value.",
+    "wear_message": "You put on the fez. The TARDIS lights flicker in what might be judgement.",
+    "use_alone": "You adjust the fez. Morale improves by an amount science refuses to quantify.",
+    "misuse": "The fez fails to solve that, but looks unjustifiably confident."
+  },
+  "bow_tie": {
+    "name": "bow tie",
+    "aliases": ["bow tie", "tie"],
+    "portable": true,
+    "wearable": true,
+    "description": "A neat bow tie with the compressed confidence of an entire thesis on style.",
+    "wear_message": "You fasten the bow tie. It looks prepared for a lecture, a chase, or both.",
+    "use_alone": "The bow tie sits there being improbable formalwear.",
+    "misuse": "The bow tie contributes moral support and nothing mechanical."
+  },
+  "angel_proof_mirror": {
+    "name": "angel-proof mirror",
+    "aliases": ["mirror", "angel mirror", "hand mirror"],
+    "portable": true,
+    "description": "A reinforced hand mirror with a note: FOR STATUES THAT DISRESPECT PERSONAL SPACE.",
+    "use_alone": "You check the mirror. Behind you: nothing new. That is the dream.",
+    "misuse": "The mirror reflects your plan back at you. It has concerns.",
+    "optional_uses": {
+      "statue|angel": "You angle the mirror toward the statue and keep its reflection pinned. The stone stays grudgingly stone."
+    }
+  },
+  "gallifreyan_cube": {
+    "name": "Gallifreyan cube",
+    "aliases": ["cube", "gallifreyan cube", "geometry cube"],
+    "portable": true,
+    "description": "A palm-sized cube etched with circular Gallifreyan geometry. It feels heavier when pointed at a lie.",
+    "use_alone": "The cube unfolds into a shape that has too many corners, then politely becomes a cube again.",
+    "misuse": "The cube rotates once, unimpressed by linear thinking.",
+    "optional_uses": {
+      "chalk marks|symbols": "The cube hums at the chalk marks. The spiral means archive, warning, and please remember us."
+    }
+  },
+  "rivers_diary": {
+    "name": "blue diary",
+    "aliases": ["diary", "river diary", "blue diary"],
+    "portable": true,
+    "description": "A blue diary with pages that arrange themselves around spoilers. It smells faintly of dust, perfume, and locked doors.",
+    "use_alone": "The diary snaps shut before you can learn anything too convenient.",
+    "misuse": "The diary refuses, with the air of someone who knows your future and is being smug about it.",
+    "read": "Most pages politely blur. One sentence remains: Trust the question, not the archive."
+  },
+  "k9_whistle": {
+    "name": "K9 whistle",
+    "aliases": ["whistle", "k9 whistle", "dog whistle"],
+    "portable": true,
+    "description": "A small metal whistle tuned to frequencies appreciated by robot dogs, some computers, and one cheese grater in Belgium.",
+    "use_alone": "The whistle emits no sound you can hear. The library index machine looks briefly attentive.",
+    "misuse": "Nothing answers, though the nearest machine seems slightly more obedient."
+  },
+  "vortex_manipulator": {
+    "name": "vortex manipulator",
+    "aliases": ["manipulator", "vortex manipulator", "wrist strap"],
+    "portable": true,
+    "description": "A battered wrist-mounted time device. Useful, dangerous, and smug about both.",
+    "use_alone": "The manipulator is out of charge. For once, it cannot make anything worse unaided.",
+    "misuse": "The manipulator blinks LOW POWER in a font that feels flirtatiously irresponsible."
+  },
+  "charged_vortex_manipulator": {
+    "name": "charged vortex manipulator",
+    "aliases": ["charged manipulator", "charged vortex manipulator", "wrist device"],
+    "portable": true,
+    "description": "A charged vortex manipulator. It hums with enough artron energy to make every safety inspector in history look up at once.",
+    "use_alone": "It offers to jump you three meters left and two decades sideways. You decline for now.",
+    "misuse": "The manipulator suggests a shortcut that would leave your eyebrows in 1888."
+  },
+  "artron_battery": {
+    "name": "artron battery",
+    "aliases": ["battery", "artron battery", "blue battery"],
+    "portable": true,
+    "description": "A blue battery full of condensed time-energy. It thrums like a tiny second heartbeat.",
+    "use_alone": "The battery warms your palm. Nearby instruments become very interested.",
+    "misuse": "The battery is powerful, not obedient."
+  },
+  "timey_wimey_detector": {
+    "name": "timey-wimey detector",
+    "aliases": ["detector", "timey wimey detector", "timey-wimey detector"],
+    "portable": true,
+    "description": "A handheld detector made of brass, glass, and optimism. It goes ding when there is stuff.",
+    "use_alone": "Ding. There is definitely stuff.",
+    "misuse": "The detector dings in a tone that means: be more specific."
+  },
+  "wideband_timey_wimey_detector": {
+    "name": "wideband timey-wimey detector",
+    "aliases": ["wideband detector", "upgraded detector", "detector"],
+    "portable": true,
+    "description": "The upgraded detector sees temporal seams, bad lies, and some kinds of soup.",
+    "use_alone": "Ding. There is definitely stuff, and some of it is looking back.",
+    "misuse": "The detector produces a graph shaped like a shrug."
+  },
+  "perception_filter": {
+    "name": "perception filter",
+    "aliases": ["filter", "perception filter", "charm"],
+    "portable": true,
+    "description": "A tiny device that persuades attention to slide elsewhere. It does not make you invisible. It makes you tomorrow's problem.",
+    "use_alone": "You switch it on. For a moment, even your own anxiety loses interest.",
+    "misuse": "The filter makes the wrong thing uninteresting, which is somehow more awkward than failure."
+  },
+  "anti_plastic_vial": {
+    "name": "anti-plastic vial",
+    "aliases": ["vial", "anti plastic", "anti-plastic"],
+    "portable": true,
+    "description": "A sealed vial of anti-plastic compound. Handy against hostile shop-window energy, less handy against human bureaucracy.",
+    "use_alone": "You leave the vial sealed. Today has enough cleanup.",
+    "misuse": "The vial sloshes in a way that says: please find an Auton first."
+  },
+  "banana": {
+    "name": "banana",
+    "aliases": ["banana", "fruit"],
+    "portable": true,
+    "description": "A banana. Portable potassium, emergency snack, possible ranged distraction, and proof that not every tool needs a glowing bit.",
+    "use_alone": "You eat the banana. Excellent choice. Your potassium-based confidence rises.",
+    "misuse": "The banana is willing, but the laws of physics ask for a clearer plan.",
+    "optional_uses": {
+      "watchman|guard": "The watchman accepts that the banana is evidence of something, though neither of you can say what."
+    }
+  },
+  "dematerialization_circuit": {
+    "name": "dematerialization circuit",
+    "aliases": ["circuit", "dematerialization circuit", "demat circuit"],
+    "portable": true,
+    "description": "A scorched circuit board responsible for doing the impossible politely.",
+    "use_alone": "The circuit sparks. You decide not to become part of its theory of travel.",
+    "misuse": "That socket is not worthy of this circuit's emotional complexity."
+  },
+  "dalek_eyestalk_lens": {
+    "name": "Dalek eyestalk lens",
+    "aliases": ["lens", "eyestalk lens", "dalek lens"],
+    "portable": true,
+    "description": "A cracked Dalek eyestalk lens. It makes everything seen through it look like either a target or an error.",
+    "use_alone": "You look through the lens. It classifies a nearby wall as INSUFFICIENTLY OBEDIENT.",
+    "misuse": "The lens adds menace but no solution."
+  },
+  "temporal_shard": {
+    "name": "London fracture shard",
+    "aliases": ["shard", "temporal shard", "fracture shard", "london shard"],
+    "portable": true,
+    "description": "A splinter of frozen Vortex light from London, 1963. It contains a beginning, a warning, and the ache of a story being stolen.",
+    "use_alone": "The shard shows a junkyard, then a library, then a red world under glass. It wants to be set into the TARDIS console.",
+    "misuse": "The shard vibrates like a tuning fork struck against memory."
+  }
+}

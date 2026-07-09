@@ -1,0 +1,604 @@
+{
+  "console_room": {
+    "name": "TARDIS Console Room",
+    "zone": "TARDIS",
+    "description": "You stand in the TARDIS console room. The central column rises and falls with nervous light, as if the old girl is breathing through a bad dream. Roundels glow along the walls. Somewhere beneath the floor, the engines knock three times.",
+    "sound": "The time rotor wheezes, catches, and mutters like a genius pretending not to panic.",
+    "smell": "It smells of warm dust, ozone, old tea, and a brand-new disaster.",
+    "scan": "The console is saturated with artron turbulence. One fracture signature points toward London, 1963.",
+    "items": ["sonic_screwdriver"],
+    "npcs": [],
+    "objects": {
+      "console": {
+        "name": "console",
+        "aliases": ["control console", "controls", "control panel", "panel"],
+        "description": "The console is a hexagonal argument between brass, glass, coral, and improvisation. A hairline crack of blue-white light crawls around the coordinate lever."
+      },
+      "central_column": {
+        "name": "central column",
+        "aliases": ["time rotor", "column", "rotor"],
+        "description": "The central column moves with a stutter that feels less mechanical than emotional. It is trying to fly while remembering too many landings."
+      },
+      "roundels": {
+        "name": "roundels",
+        "aliases": ["walls", "round things"],
+        "description": "Round things. Good old round things. Several glow in colors that probably have names only bees and Time Lords can see."
+      },
+      "scanner": {
+        "name": "scanner",
+        "aliases": ["screen", "monitor", "coordinate display"],
+        "description": "The scanner shows a foggy junkyard, a cracked television, and one frame of a Dalek bunker before the picture folds itself into static."
+      },
+      "time_crack": {
+        "name": "time crack",
+        "aliases": ["crack", "fracture", "blue crack", "hairline crack"],
+        "description": "The crack is not quite damage. It has edges like torn paper and depth like a confession."
+      },
+      "doors": {
+        "name": "TARDIS doors",
+        "aliases": ["door", "doors", "police box doors"],
+        "description": "The doors are shut. Beyond them, the universe is either waiting politely or lining up a joke."
+      }
+    },
+    "exits": {
+      "east": "wardrobe",
+      "west": "library",
+      "north": "cloister_room",
+      "south": "workshop",
+      "up": "memory_gallery",
+      "down": "temporal_engine_chamber"
+    }
+  },
+  "wardrobe": {
+    "name": "TARDIS Wardrobe",
+    "zone": "TARDIS",
+    "description": "Coats, cloaks, boots, hats, scarves, and several garments that appear to have been designed by thunderstorms fill an impossible chamber. The racks curve away into misty depth.",
+    "sound": "Hangers click together in a rhythm that sounds suspiciously like applause.",
+    "smell": "Wool, velvet, cedar, dust, and one pocket universe full of lavender.",
+    "items": ["psychic_paper", "scarf", "fez", "bow_tie", "angel_proof_mirror"],
+    "npcs": [],
+    "objects": {
+      "coat_rack": {
+        "name": "coat rack",
+        "aliases": ["coats", "racks", "wardrobe racks"],
+        "description": "Pockets within pockets. One coat has a tag reading: FOR WHEN YOU NEED TO LOOK OFFICIAL AND SLIGHTLY LOST."
+      },
+      "mirror": {
+        "name": "mirror",
+        "aliases": ["long mirror", "standing mirror"],
+        "description": "The mirror shows you wearing three possible expressions: curiosity, guilt, and the one you use when running becomes inevitable."
+      }
+    },
+    "exits": {
+      "west": "console_room"
+    }
+  },
+  "library": {
+    "name": "TARDIS Library",
+    "zone": "TARDIS",
+    "description": "The library smells like paper that survived the end of several worlds. Ladders roll by themselves. A book flutters open to a page that politely refuses to be born yet.",
+    "sound": "Pages turn in rooms you cannot see.",
+    "smell": "Ancient paper, ink, and the clean electric smell of a database pretending to be a dog.",
+    "items": ["gallifreyan_cube", "rivers_diary", "k9_whistle"],
+    "npcs": ["k9_echo"],
+    "objects": {
+      "shelves": {
+        "name": "shelves",
+        "aliases": ["books", "bookcases", "library shelves"],
+        "description": "The shelves hold histories, counter-histories, recipe books, and one slim volume titled Effective Apologies To Queens."
+      },
+      "index": {
+        "name": "index machine",
+        "aliases": ["index", "card catalog", "catalog"],
+        "description": "The index machine has drawers labelled PEOPLE I SHOULD HAVE SAVED, PEOPLE WHO SAVED ME, and BANANAS: STRATEGIC USES."
+      }
+    },
+    "exits": {
+      "east": "console_room"
+    }
+  },
+  "cloister_room": {
+    "name": "Cloister Room",
+    "zone": "TARDIS",
+    "description": "Stone arches rise beneath a ceiling of impossible stars. Vines curl around a bell the size of a small moon's guilty conscience.",
+    "sound": "The cloister bell is silent, which is never as comforting as it sounds.",
+    "smell": "Cold stone, green leaves, and a storm trapped in a chapel.",
+    "items": [],
+    "npcs": [],
+    "objects": {
+      "cloister_bell": {
+        "name": "cloister bell",
+        "aliases": ["bell"],
+        "description": "The bell hangs in perfect stillness. It is the kind of quiet that has already read the emergency manual."
+      },
+      "vines": {
+        "name": "vines",
+        "aliases": ["plants", "creepers"],
+        "description": "The vines have grown around several old warning plaques, as if trying to make danger more decorative."
+      }
+    },
+    "exits": {
+      "south": "console_room",
+      "east": "zero_room"
+    }
+  },
+  "zero_room": {
+    "name": "Zero Room",
+    "zone": "TARDIS",
+    "description": "A plain white chamber hums with gentle absence. No angles argue here. No memories snag. Even your thoughts take their shoes off.",
+    "sound": "Almost silence. Almost.",
+    "smell": "Nothing at all, which is deeply suspicious.",
+    "items": [],
+    "npcs": [],
+    "objects": {
+      "white_walls": {
+        "name": "white walls",
+        "aliases": ["walls", "room"],
+        "description": "The walls are blank enough to be kind. A useful place if regeneration ever becomes more than a dramatic threat."
+      }
+    },
+    "exits": {
+      "west": "cloister_room"
+    }
+  },
+  "workshop": {
+    "name": "TARDIS Workshop",
+    "zone": "TARDIS",
+    "description": "Benches overflow with impossible tools, retired console parts, carefully labelled disasters, and half a kettle that appears to work in eleven dimensions.",
+    "sound": "Something under a tarpaulin pings every few seconds, proud of itself.",
+    "smell": "Hot metal, solder, tea, and one alarming hint of banana.",
+    "items": ["vortex_manipulator", "artron_battery", "timey_wimey_detector", "perception_filter", "anti_plastic_vial"],
+    "npcs": [],
+    "objects": {
+      "tarpaulin": {
+        "name": "tarpaulin",
+        "aliases": ["covered thing", "sheet"],
+        "description": "The shape underneath is either a scooter, a quantum loom, or a scooter that became a quantum loom for tax reasons."
+      },
+      "tool_bench": {
+        "name": "tool bench",
+        "aliases": ["bench", "tools"],
+        "description": "The bench contains sonic couplers, temporal calipers, string, and a handwritten sign: DO NOT BUILD ANOTHER THING THAT BEEPS."
+      }
+    },
+    "exits": {
+      "north": "console_room",
+      "east": "food_machine_room",
+      "south": "faulty_corridor",
+      "down": "temporal_engine_chamber"
+    }
+  },
+  "food_machine_room": {
+    "name": "Food Machine Room",
+    "zone": "TARDIS",
+    "description": "A wall of antique food machines blinks in culinary defiance. One slot dispenses soup. One dispenses moral support. One is labelled PROBABLY NOT FISH.",
+    "sound": "Coins clink somewhere inside a machine that has never accepted money.",
+    "smell": "Sugar, toast, and a curry from a century that had not invented Wednesdays.",
+    "items": ["jelly_babies", "banana"],
+    "npcs": [],
+    "objects": {
+      "food_machines": {
+        "name": "food machines",
+        "aliases": ["machine", "machines", "vending machine"],
+        "description": "The machines offer jelly babies, a banana, something green called lunch, and a printed apology."
+      }
+    },
+    "exits": {
+      "west": "workshop",
+      "east": "swimming_pool"
+    }
+  },
+  "swimming_pool": {
+    "name": "Swimming Pool",
+    "zone": "TARDIS",
+    "description": "The swimming pool glitters under a painted sky. A sign reads: NO DIVING DURING MATERIALIZATION, AGAIN.",
+    "sound": "Water laps against tile with suspiciously good rhythm.",
+    "smell": "Chlorine, starlight, and old warnings.",
+    "items": [],
+    "npcs": [],
+    "objects": {
+      "pool": {
+        "name": "pool",
+        "aliases": ["water", "swimming pool"],
+        "description": "The water reflects a cathedral, a red desert, and your own face looking much more tired than you meant to be."
+      }
+    },
+    "exits": {
+      "west": "food_machine_room",
+      "north": "faulty_corridor"
+    }
+  },
+  "faulty_corridor": {
+    "name": "Faulty Corridor That Was Not There Yesterday",
+    "zone": "TARDIS",
+    "description": "The corridor slopes in at least two emotional directions. Doors flicker along the walls and then pretend they were always doors.",
+    "sound": "The corridor creaks like it is trying to remember its floor plan.",
+    "smell": "Dust, carpet, and a faint smell of rain from a planet with no clouds.",
+    "items": [],
+    "npcs": [],
+    "objects": {
+      "wrong_door": {
+        "name": "wrong door",
+        "aliases": ["doors", "door", "flickering doors"],
+        "description": "One door is labelled SWIMMING POOL, one is labelled CERTAIN DOOM, and one is labelled PROBABLY ALSO SWIMMING POOL."
+      }
+    },
+    "exits": {
+      "north": "workshop",
+      "south": "swimming_pool",
+      "east": "forgotten_door"
+    }
+  },
+  "forgotten_door": {
+    "name": "Door That Opens When You Forget",
+    "zone": "TARDIS",
+    "description": "A narrow blue door stands alone in a short corridor. The label keeps changing whenever you try to read it directly.",
+    "sound": "You hear a thought being misplaced.",
+    "smell": "Old chalk and fresh impossible.",
+    "items": [],
+    "npcs": [],
+    "objects": {
+      "forgotten_door": {
+        "name": "forgotten door",
+        "aliases": ["door", "blue door", "label"],
+        "description": "The door has no handle while you remember that doors need handles."
+      }
+    },
+    "exits": {
+      "west": "faulty_corridor",
+      "east": {
+        "to": "memory_gallery",
+        "hidden_until_flag": "memory_gallery_secret"
+      }
+    }
+  },
+  "memory_gallery": {
+    "name": "Memory Gallery",
+    "zone": "TARDIS",
+    "description": "Paintings and holograms drift in soft orbit: places saved, places lost, places that have not decided which they are. One painting shows a woman looking away from a storm.",
+    "sound": "Distant voices murmur without becoming words.",
+    "smell": "Varnish, rain, and the ache of old corridors.",
+    "items": [],
+    "npcs": ["archivist_echo"],
+    "objects": {
+      "painting": {
+        "name": "impossible painting",
+        "aliases": ["painting", "woman painting", "storm painting"],
+        "description": "The painting should not exist yet. The figure has no face, only a library stamp where memory should be."
+      },
+      "old_console_parts": {
+        "name": "old console parts",
+        "aliases": ["console parts", "parts", "old parts"],
+        "description": "A glass tube, a brass lever, a coral strut, and a cracked keyboard sit together like retired musicians."
+      }
+    },
+    "exits": {
+      "down": "console_room",
+      "north": "weeping_preview"
+    }
+  },
+  "temporal_engine_chamber": {
+    "name": "Temporal Engine Chamber",
+    "zone": "TARDIS",
+    "description": "Engines the size of cathedrals rotate in the walls. Artron conduits twist through the air like frozen lightning. A scorched socket waits near the main drive.",
+    "sound": "The engines thrum in a rhythm your hearts almost recognize.",
+    "smell": "Ozone, warm brass, and very determined electricity.",
+    "items": ["dematerialization_circuit"],
+    "npcs": [],
+    "objects": {
+      "engines": {
+        "name": "temporal engines",
+        "aliases": ["engine", "engines", "main drive", "drive"],
+        "description": "The engines are trying to hold the TARDIS together while history files a complaint."
+      },
+      "socket": {
+        "name": "scorched socket",
+        "aliases": ["socket", "scorched socket"],
+        "description": "A dematerialization circuit should fit here. It is the sort of socket that looks empty in an accusatory way."
+      }
+    },
+    "exits": {
+      "up": "console_room",
+      "north": "workshop"
+    }
+  },
+  "junkyard_gate": {
+    "name": "Junkyard Gate, London 1963",
+    "zone": "London 1963",
+    "description": "Fog presses against a corrugated gate under a weak streetlamp. Coal Hill is a dark shape up the road. Behind the gate, heaps of scrap lean together like conspirators.",
+    "sound": "A bus growls far away. The fog swallows the rest.",
+    "smell": "Coal smoke, wet iron, old newspapers, and the metallic tang of a wounded timeline.",
+    "items": [],
+    "npcs": ["night_watchman"],
+    "objects": {
+      "gate": {
+        "name": "junkyard gate",
+        "aliases": ["gate", "locked gate"],
+        "description": "The gate is padlocked. The padlock is ordinary, which makes it almost exotic."
+      },
+      "fog": {
+        "name": "fog",
+        "aliases": ["mist", "street fog"],
+        "description": "The fog drifts in loops. Once, briefly, it forms the shape of a question mark and then gets embarrassed."
+      },
+      "clipboard": {
+        "name": "watchman's clipboard",
+        "aliases": ["clipboard", "watchman clipboard"],
+        "description": "The clipboard lists deliveries, suspicious noises, and a new category: blue box, definitely not mine."
+      }
+    },
+    "exits": {
+      "north": "coal_hill_lane",
+      "south": {
+        "to": "foggy_junkyard",
+        "requires_flag": "junkyard_gate_open",
+        "locked_message": "The gate is locked and the watchman is watching with the intensity of a man who has one job."
+      }
+    }
+  },
+  "coal_hill_lane": {
+    "name": "Coal Hill Lane",
+    "zone": "London 1963",
+    "description": "The school railings shine with rain. Somewhere beyond them, classrooms sleep under chalk dust and the future pretending to be ordinary.",
+    "sound": "A distant clock ticks with slightly too much confidence.",
+    "smell": "Rain, slate, and ink.",
+    "items": [],
+    "npcs": [],
+    "objects": {
+      "school": {
+        "name": "Coal Hill School",
+        "aliases": ["school", "railings", "coal hill"],
+        "description": "A perfectly ordinary school, apart from the way the air around it remembers being the start of everything."
+      },
+      "lamp": {
+        "name": "streetlamp",
+        "aliases": ["lamp", "street lamp"],
+        "description": "The lamp flickers in a rhythm like Morse code, except the message is just: LOOK CLOSER."
+      }
+    },
+    "exits": {
+      "south": "junkyard_gate",
+      "east": "cracked_television_room"
+    }
+  },
+  "foggy_junkyard": {
+    "name": "Foggy Junkyard",
+    "zone": "London 1963",
+    "description": "Scrap metal rises in towers: bicycle frames, cracked signs, broken radios, a pram with no wheels. In the center, a battered police box stands as if trying to look casual.",
+    "sound": "The scrap ticks and settles. Somewhere, a television whispers through dead valves.",
+    "smell": "Rust, damp wood, and electricity leaking from yesterday.",
+    "items": [],
+    "npcs": [],
+    "objects": {
+      "scrap": {
+        "name": "scrap heaps",
+        "aliases": ["scrap", "junk", "heaps", "metal"],
+        "description": "The heaps contain ordinary junk, extraordinary junk, and one toaster that keeps trying to predict elections."
+      },
+      "police_box": {
+        "name": "police box",
+        "aliases": ["tardis", "blue box", "box"],
+        "description": "A battered blue police box. Yours, probably. Unless the fracture is getting nostalgic in three dimensions."
+      }
+    },
+    "exits": {
+      "north": "junkyard_gate",
+      "east": "junkyard_office",
+      "south": "police_box_exterior",
+      "down": "under_junkyard"
+    }
+  },
+  "police_box_exterior": {
+    "name": "Police Box Exterior",
+    "zone": "London 1963",
+    "description": "The police box stands amid wet scrap, blue paint dulled by fog. The lamp on top pulses like a lighthouse for lost centuries.",
+    "sound": "The old ship hums behind the doors, pretending she is not listening.",
+    "smell": "Rain on paint, temporal dust, and home.",
+    "items": [],
+    "npcs": [],
+    "objects": {
+      "police_box": {
+        "name": "police box",
+        "aliases": ["tardis", "blue box", "box", "doors", "lock"],
+        "description": "The lock recognizes you with the tired affection of an ancient friend."
+      }
+    },
+    "exits": {
+      "north": "foggy_junkyard"
+    }
+  },
+  "junkyard_office": {
+    "name": "Junkyard Office",
+    "zone": "London 1963",
+    "description": "A cramped office leans against the junkyard wall. A radio mutters through static. Files, tea stains, and one very determined journalist occupy the desk.",
+    "sound": "The radio hisses with a signal that keeps almost becoming a voice.",
+    "smell": "Tea, damp paper, and old tobacco trapped in the wallpaper.",
+    "items": [],
+    "npcs": ["sarah_jane"],
+    "objects": {
+      "desk": {
+        "name": "desk",
+        "aliases": ["files", "papers", "office desk"],
+        "description": "The papers are full of missing seconds, repeated dates, and witness sketches of a woman made of library stamps."
+      },
+      "radio": {
+        "name": "radio",
+        "aliases": ["wireless", "static radio"],
+        "description": "The radio receives shipping forecasts, a children's program, and a whisper saying: preserve the story, preserve the Doctor."
+      }
+    },
+    "exits": {
+      "west": "foggy_junkyard",
+      "east": "cracked_television_room"
+    }
+  },
+  "cracked_television_room": {
+    "name": "Room With The Cracked Television",
+    "zone": "London 1963",
+    "description": "A small back room is lit by a television with a cracked screen. The picture shows a junkyard, then a red desert, then you looking at yourself from behind.",
+    "sound": "The television whistles above human hearing, which is rude because it knows you are not entirely human.",
+    "smell": "Hot dust, ozone, and something cold pushing through glass.",
+    "items": [],
+    "npcs": [],
+    "objects": {
+      "television": {
+        "name": "cracked television",
+        "aliases": ["tv", "screen", "television", "cracked screen"],
+        "description": "The crack in the screen is a perfect match for the one on the TARDIS console. The image inside is not being broadcast. It is being remembered."
+      },
+      "aerial": {
+        "name": "bent aerial",
+        "aliases": ["aerial", "antenna"],
+        "description": "The aerial points toward the junkyard, then toward the stars, then toward your pocket."
+      }
+    },
+    "exits": {
+      "west": "junkyard_office",
+      "north": "coal_hill_lane",
+      "down": "cable_nest"
+    }
+  },
+  "under_junkyard": {
+    "name": "Under The Junkyard",
+    "zone": "London 1963",
+    "description": "A narrow service tunnel runs beneath the scrap. The brickwork is older than the junkyard and newer than the shadow moving across it.",
+    "sound": "Water drips upward every seventh drop.",
+    "smell": "Mud, iron, and a breath of alien antiseptic.",
+    "items": [],
+    "npcs": [],
+    "objects": {
+      "chalk_marks": {
+        "name": "chalk marks",
+        "aliases": ["marks", "chalk", "symbols"],
+        "description": "The chalk marks repeat the same spiral. It means 'archive' in a language that has not been invented yet."
+      },
+      "tunnel": {
+        "name": "tunnel",
+        "aliases": ["service tunnel", "brickwork"],
+        "description": "The tunnel bends toward the cable nest. The shadows here are long, but not hungry. Not yet."
+      }
+    },
+    "exits": {
+      "up": "foggy_junkyard",
+      "east": "cable_nest"
+    }
+  },
+  "cable_nest": {
+    "name": "Cable Nest",
+    "zone": "London 1963",
+    "description": "A knot of black cables hangs over a ragged gap in the tunnel floor. Blue sparks chase one another across the insulation, giggling in electricity.",
+    "sound": "The cables crackle and whisper in broadcast voices.",
+    "smell": "Burnt rubber and temporal ozone.",
+    "items": [],
+    "npcs": [],
+    "objects": {
+      "cables": {
+        "name": "cable nest",
+        "aliases": ["cable", "cables", "wire", "wires", "gap"],
+        "description": "The cables are live. The gap below is full of broken television light. A long insulating object could anchor a safe route east."
+      }
+    },
+    "exits": {
+      "west": "under_junkyard",
+      "up": "cracked_television_room",
+      "east": {
+        "to": "fractured_bunker",
+        "requires_flag": "cable_bridge",
+        "locked_message": "The sparking gap blocks the way east. You need a safe line or bridge."
+      }
+    }
+  },
+  "fractured_bunker": {
+    "name": "Skaro War Bunker Echo",
+    "zone": "Skaro War Bunker",
+    "description": "The tunnel opens into a bunker that cannot be under London and yet absolutely is. Metal walls sweat radiation warnings. A dead monitor repeats tactical symbols in Dalek script.",
+    "sound": "A distant voice barks half a command, then rewinds.",
+    "smell": "Dust, metal, and old war sealed badly.",
+    "items": ["dalek_eyestalk_lens"],
+    "npcs": [],
+    "objects": {
+      "monitor": {
+        "name": "dead monitor",
+        "aliases": ["monitor", "dalek monitor", "screen"],
+        "description": "The monitor displays a map of a bunker wrapped around a junkyard like a bad idea around a worse one."
+      },
+      "radiation_warnings": {
+        "name": "radiation warnings",
+        "aliases": ["warnings", "signs", "symbols"],
+        "description": "The warnings are old, stern, and partly crossed out by someone who preferred danger to paperwork."
+      }
+    },
+    "exits": {
+      "west": "cable_nest",
+      "east": "dalek_logic_chamber"
+    }
+  },
+  "dalek_logic_chamber": {
+    "name": "Dalek Logic Chamber",
+    "zone": "Skaro War Bunker",
+    "description": "A circular chamber of black metal surrounds a sealed archive door. A damaged Dalek waits beneath a shower of sparks, its eyestalk twitching between hatred and calculation.",
+    "sound": "The Dalek's casing ticks as cooling metal contracts around a very old fury.",
+    "smell": "Scorched circuitry, dust, and fear refusing to admit its name.",
+    "items": [],
+    "npcs": ["damaged_dalek"],
+    "objects": {
+      "archive_door": {
+        "name": "archive door",
+        "aliases": ["door", "sealed door", "thal archive door"],
+        "description": "The archive door is sealed by a logic lock. The lock wants a war answer. That is usually how you know to give it anything else."
+      },
+      "empathy_relay": {
+        "name": "empathy relay",
+        "aliases": ["relay", "damaged relay", "dalek relay"],
+        "description": "A tiny unauthorized component glows beneath a cracked casing plate. It is absurd, fragile, and possibly the most dangerous thing in the room."
+      }
+    },
+    "exits": {
+      "west": "fractured_bunker",
+      "north": {
+        "to": "hidden_thal_archive",
+        "requires_flag": "dalek_encounter_resolved",
+        "locked_message": "The damaged Dalek blocks the archive door. This problem has a plunger, a gunstick, and a philosophical vulnerability."
+      }
+    }
+  },
+  "hidden_thal_archive": {
+    "name": "Hidden Thal Archive",
+    "zone": "Skaro War Bunker",
+    "description": "Shelves of crystal records glow in the dark. The archive is less a military secret than a stubborn act of remembering people as people.",
+    "sound": "Crystal records chime softly, each tone a preserved name.",
+    "smell": "Clean mineral dust and old hope.",
+    "items": [],
+    "npcs": [],
+    "objects": {
+      "archive": {
+        "name": "Thal archive",
+        "aliases": ["archive", "records", "crystal records", "thal records"],
+        "description": "Thousands of names are stored here, surrounded by maps, evacuation codes, and songs written by people who expected to have a future.",
+        "read": "The records need a deliberate READ ARCHIVE command. Names deserve ceremony."
+      }
+    },
+    "exits": {
+      "south": "dalek_logic_chamber"
+    }
+  },
+  "weeping_preview": {
+    "name": "Unfiled Angel Alcove",
+    "zone": "TARDIS",
+    "description": "A tiny alcove in the Memory Gallery contains one stone hand covering one stone face. It is only a preview of a worse place. That does not make it safe.",
+    "sound": "Stone does not breathe. You listen anyway.",
+    "smell": "Cold dust and camera flash.",
+    "items": [],
+    "npcs": [],
+    "objects": {
+      "statue": {
+        "name": "stone statue",
+        "aliases": ["statue", "angel", "stone angel"],
+        "description": "The statue is still. You are very committed to keeping that sentence true."
+      }
+    },
+    "exits": {
+      "south": "memory_gallery"
+    }
+  }
+}

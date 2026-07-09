@@ -1,0 +1,26 @@
+{
+  "achievements": [
+    "Never Leave Without It",
+    "TARDIS Whisperer",
+    "Round Things",
+    "Sugar-Based Diplomacy",
+    "Fashion Engineering",
+    "The First Fracture",
+    "Argument Over Armament",
+    "Good Dog, Bad Timeline",
+    "Hat Logic",
+    "The Dalek Declines A Sweet",
+    "Old Friends, New Sweets",
+    "Absolutely Not A Safe Idea",
+    "Blink And You Miss The Demo"
+  ],
+  "full_game_flags_reserved": [
+    "mars_fixed_point_respected",
+    "library_shadow_protocol_learned",
+    "judoon_stamp_acquired",
+    "silence_notes_written",
+    "trap_street_debt_paid",
+    "pandorica_signature_decoded",
+    "gallifrey_matrix_echo_spared"
+  ]
+}

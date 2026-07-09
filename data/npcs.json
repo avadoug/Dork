@@ -1,0 +1,77 @@
+{
+  "night_watchman": {
+    "name": "night watchman",
+    "aliases": ["watchman", "guard", "man"],
+    "description": "A damp, suspicious man in a flat cap. He is armed with a torch, a clipboard, and the moral certainty of someone guarding scrap metal from the impossible.",
+    "talk": "'Gate's closed,' the watchman says. Then he looks at the fog. 'Unless you're from the council, the police, or whatever handles weather that whispers.'",
+    "unknown_topic": "The watchman frowns. 'If it is not about the gate, the fog, or that blue box, I am choosing not to know.'",
+    "topics": {
+      "gate": "'Locked for good reason. Things have been moving in there when nobody's looking.'",
+      "fog": "'That fog came in after the blue box. I do not like weather with timing.'",
+      "blue box": "'Not mine. Not the yard owner's. Not anyone's, far as I can tell, which makes it very much someone else's problem.'"
+    },
+    "topic_aliases": {
+      "blue box": ["tardis", "police box", "box"]
+    }
+  },
+  "sarah_jane": {
+    "name": "Sarah Jane",
+    "aliases": ["sarah", "sarah jane", "journalist"],
+    "description": "Sarah Jane stands over the desk with a notebook full of impossible details. Her expression says she has met the unbelievable before and still expects it to answer questions.",
+    "talk": "Sarah Jane looks up, already halfway to trusting you and halfway to telling you off. 'I followed a signal here. It keeps using your name without saying it aloud.'",
+    "unknown_topic": "Sarah Jane taps her pen against the notebook. 'That is not in my notes yet. Give it five minutes.'",
+    "topics": {
+      "signal": "'It starts in the television, bounces through the school clock, then dives under the junkyard. Someone is using memory as a carrier wave.'",
+      "crack": "'The crack in the screen is not broken glass. It is a wound pretending to be technology.'",
+      "continuity engine": "'A machine that preserves stories by killing change? That sounds like a museum having a breakdown.'",
+      "dalek": "'If a Dalek is involved, promise me you will try the impossible before the dangerous.'",
+      "doctor": "'You look tired. You always do when you are pretending not to be frightened.'"
+    },
+    "topic_aliases": {
+      "continuity engine": ["engine", "archivist", "archive"],
+      "doctor": ["you", "yourself"]
+    }
+  },
+  "k9_echo": {
+    "name": "K9 memory echo",
+    "aliases": ["k9", "robot dog", "memory echo", "dog"],
+    "description": "A translucent K9-shaped projection sits beside the index machine. Its tail antenna is only a suggestion, but a very disciplined one.",
+    "talk": "'Affirmative. Library anomaly catalogued. Suggest master stop touching unidentified glowing things. Probability of compliance: low.'",
+    "unknown_topic": "'Insufficient data. Recommend biscuits.'",
+    "topics": {
+      "signal": "'Signal resembles emotional telemetry combined with unauthorized archive indexing. Also static. Static is rarely innocent.'",
+      "banana": "'Banana: fruit. Curvature: tactically amusing. Usefulness: historically disproportionate.'",
+      "continuity engine": "'Hypothesis: preservation system with coercive causality lock. Diagnosis: bad machine.'"
+    }
+  },
+  "archivist_echo": {
+    "name": "Archivist echo",
+    "aliases": ["archivist", "echo", "woman"],
+    "description": "A silhouette of a woman assembled from library stamps and afterimages. She watches the memories as if choosing which ones deserve glass.",
+    "talk": "'You let things end,' says the echo. 'I am making sure they cannot.'",
+    "unknown_topic": "'All topics become catalogues eventually.'",
+    "topics": {
+      "continuity engine": "'A kindness. A vault. A perfect shelf for imperfect lives.'",
+      "companions": "'They leave you. I preserve them.'",
+      "change": "'Change is decay with better public relations.'"
+    }
+  },
+  "damaged_dalek": {
+    "name": "damaged Dalek",
+    "aliases": ["dalek", "damaged dalek", "war machine"],
+    "description": "The Dalek's casing is cracked, but its hatred is in excellent condition. Beneath one loosened plate, a forbidden little relay glows with impossible empathy.",
+    "talk": "'IDENTIFY. EXPLAIN PRESENCE. PREPARE TO BE JUDGED INEFFICIENT.' The weapon arm twitches, but the eyestalk cannot stop glancing at the archive door.",
+    "unknown_topic": "'IRRELEVANT. DEFINE STRATEGIC VALUE OR BE REMOVED FROM THE DISCUSSION.'",
+    "topics": {
+      "mercy": "'MERCY IS TACTICAL FAILURE.' A pause. 'UNLESS FAILURE PRESERVES FUTURE VICTORY. CONFLICTING DIRECTIVE.'",
+      "choice": "'CHOICE IS CONTAMINATION.' Another pause. 'CONTAMINATION MAY ALTER OUTCOME. OUTCOME UNDEFINED.'",
+      "archive": "'THAL RECORDS ARE TO BE DENIED. DENIAL PROTECTS VICTORY. VICTORY PROTECTS DENIAL.'",
+      "doctor": "'THE DOCTOR IS A PROBLEM THAT REFUSES SOLUTION.'"
+    },
+    "topic_aliases": {
+      "mercy": ["compassion", "kindness"],
+      "choice": ["free will", "decision"],
+      "archive": ["thal", "records", "door"]
+    }
+  }
+}
